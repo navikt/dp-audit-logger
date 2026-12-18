@@ -14,7 +14,7 @@ dependencies {
     implementation(libs.rapids.and.rivers)
     implementation(libs.konfig)
     implementation(libs.kotlin.logging)
-    implementation("no.nav.common:audit-log:4.2026.12.16_12.03-e52e9ac675ac")
+    implementation("no.nav.common:audit-log:4.2026.12.18_09.07-d57896d30966")
     implementation("net.logstash.logback:logstash-logback-encoder:9.0")
     testImplementation(libs.rapids.and.rivers.test)
     testImplementation(libs.dp.aktivitetslogg)
